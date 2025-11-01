@@ -18,6 +18,69 @@
       transition: color 0.3s;
     }
 
+    /* 업데이트 알림 */
+    #updateNotification {
+      display: none;
+      background-color: #e8f5e9;
+      border: 1px solid #4CAF50;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 15px;
+      transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    #updateNotification.show {
+      display: block;
+    }
+
+    .update-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .update-title {
+      font-weight: bold;
+      color: #2e7d32;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    .close-update {
+      background: none;
+      border: none;
+      color: #666;
+      cursor: pointer;
+      font-size: 18px;
+      padding: 0;
+      width: auto;
+      margin: 0;
+      line-height: 1;
+      transition: color 0.3s;
+    }
+
+    .close-update:hover {
+      color: #333;
+      background: none;
+    }
+
+    .update-content {
+      font-size: 12px;
+      color: #333;
+      line-height: 1.5;
+      transition: color 0.3s;
+    }
+
+    .update-content ul {
+      margin: 8px 0 0 0;
+      padding-left: 20px;
+    }
+
+    .update-content li {
+      margin: 4px 0;
+    }
+
     button {
       width: 100%;
       padding: 8px;
@@ -112,6 +175,28 @@
         color: #ffffff;
       }
 
+      #updateNotification {
+        background-color: #1a3a1a;
+        border-color: #2d5f2d;
+      }
+
+      .update-title {
+        color: #81c784;
+      }
+
+      .close-update {
+        color: #999;
+      }
+
+      .close-update:hover {
+        color: #e0e0e0;
+        background: none;
+      }
+
+      .update-content {
+        color: #c8c8c8;
+      }
+
       button {
         background-color: #2d5f2d;
         color: #ffffff;
@@ -168,6 +253,22 @@
 </head>
 <body>
   <h2>Copy Tabs</h2>
+
+  <!-- 업데이트 알림 -->
+  <div id="updateNotification">
+    <div class="update-header">
+      <span class="update-title">What's New in v1.1.0</span>
+      <button class="close-update" id="closeUpdate">&times;</button>
+    </div>
+    <div class="update-content">
+      New features:
+      <ul>
+        <li>Supports dark mode (only follows browser settings)</li>
+        <li>Updated the icon to a beautiful gold color!</li>
+      </ul>
+    </div>
+  </div>
+
   <div class="switch-container">
     <label class="switch">
       <input type="checkbox" id="sortSwitch">

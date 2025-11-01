@@ -4,6 +4,27 @@ document.addEventListener('DOMContentLoaded', async function() {
   const copySelectedButton = document.getElementById('copySelectedButton');
   const copyAllWindowsButton = document.getElementById('copyAllWindowsButton');
   const sortSwitch = document.getElementById('sortSwitch');
+  const updateNotification = document.getElementById('updateNotification');
+  const closeUpdate = document.getElementById('closeUpdate');
+
+  // 현재 버전 확인
+  const currentVersion = chrome.runtime.getManifest().version;
+
+  // 업데이트 알림 표시 여부 확인
+  const { lastSeenVersion } = await chrome.storage.local.get('lastSeenVersion');
+
+  if (!lastSeenVersion || lastSeenVersion !== currentVersion) {
+    // 새 버전이거나 처음 설치한 경우 알림 표시
+    updateNotification.classList.add('show');
+
+    // 알림을 표시했으므로 현재 버전을 저장 (자동으로 한 번만 표시)
+    await chrome.storage.local.set({ lastSeenVersion: currentVersion });
+  }
+
+  // 업데이트 알림 닫기 버튼
+  closeUpdate.addEventListener('click', function() {
+    updateNotification.classList.remove('show');
+  });
 
   // 저장된 정렬 설정을 로드
   const { shouldSort = true } = await chrome.storage.local.get('shouldSort');
