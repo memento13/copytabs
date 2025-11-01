@@ -3,11 +3,145 @@
 <head>
   <title>Copy Tabs</title>
   <style>
+    /* 라이트 모드 (기본) */
     body {
       width: 300px;
       padding: 10px;
       font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      transition: background-color 0.3s, color 0.3s;
     }
+
+    h2 {
+      color: #000000;
+      transition: color 0.3s;
+    }
+
+    /* 업데이트 알림 */
+    #updateNotification {
+      display: none;
+      background-color: #e8f5e9;
+      border: 1px solid #4CAF50;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 15px;
+      transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    #updateNotification.show {
+      display: block;
+    }
+
+    .update-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .update-title {
+      font-weight: bold;
+      color: #2e7d32;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    .close-update {
+      background: none;
+      border: none;
+      color: #666;
+      cursor: pointer;
+      font-size: 18px;
+      padding: 0;
+      width: auto;
+      margin: 0;
+      line-height: 1;
+      transition: color 0.3s;
+    }
+
+    .close-update:hover {
+      color: #333;
+      background: none;
+    }
+
+    .update-content {
+      font-size: 12px;
+      color: #333;
+      line-height: 1.5;
+      transition: color 0.3s;
+    }
+
+    .update-content ul {
+      margin: 8px 0 0 0;
+      padding-left: 20px;
+    }
+
+    .update-content li {
+      margin: 4px 0;
+    }
+
+    .update-content a {
+      color: #2196F3;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .update-content a:hover {
+      color: #1976D2;
+      text-decoration: underline;
+    }
+
+    .github-icon {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      margin-left: 4px;
+      vertical-align: middle;
+      opacity: 0.8;
+      transition: opacity 0.3s;
+    }
+
+    .update-content a:hover .github-icon {
+      opacity: 1;
+    }
+
+    .thanks-section {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 12px;
+      line-height: 1.6;
+      transition: border-color 0.3s;
+    }
+
+    .thanks-title {
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #555;
+      transition: color 0.3s;
+    }
+
+    .contributor-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .gold-text {
+      color: #D4A017;
+      font-weight: bold;
+      text-shadow:
+        0 0 8px rgba(255, 215, 0, 0.8),
+        1px 1px 2px rgba(212, 160, 23, 0.4);
+      background: linear-gradient(135deg, #FFD700 0%, #D4A017 50%, #B8860B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+    }
+
     button {
       width: 100%;
       padding: 8px;
@@ -17,6 +151,7 @@
       border: none;
       border-radius: 4px;
       cursor: pointer;
+      transition: background-color 0.3s;
     }
     button:hover {
       background-color: #45a049;
@@ -42,6 +177,7 @@
       padding: 5px;
       background-color: #f8f9fa;
       border-radius: 4px;
+      transition: background-color 0.3s;
     }
     .switch {
       position: relative;
@@ -86,11 +222,150 @@
     .switch-label {
       font-size: 14px;
       color: #333;
+      transition: color 0.3s;
+    }
+
+    /* 다크 모드 */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #1e1e1e;
+        color: #e0e0e0;
+      }
+
+      h2 {
+        color: #ffffff;
+      }
+
+      #updateNotification {
+        background-color: #1a3a1a;
+        border-color: #2d5f2d;
+      }
+
+      .update-title {
+        color: #81c784;
+      }
+
+      .close-update {
+        color: #999;
+      }
+
+      .close-update:hover {
+        color: #e0e0e0;
+        background: none;
+      }
+
+      .update-content {
+        color: #c8c8c8;
+      }
+
+      button {
+        background-color: #2d5f2d;
+        color: #ffffff;
+        border: 1px solid #3d6f3d;
+      }
+
+      button:hover {
+        background-color: #3a7a3a;
+        border-color: #4d8f4d;
+      }
+
+      #status {
+        border: 1px solid #3a3a3a;
+      }
+
+      .success {
+        background-color: #1a3a1a;
+        color: #7fd87f;
+        border-color: #2d5f2d;
+      }
+
+      .error {
+        background-color: #3a1a1a;
+        color: #ff8080;
+        border-color: #5f2d2d;
+      }
+
+      .switch-container {
+        background-color: #2a2a2a;
+        border: 1px solid #3a3a3a;
+      }
+
+      .slider {
+        background-color: #4a4a4a;
+      }
+
+      .slider:before {
+        background-color: #d0d0d0;
+      }
+
+      input:checked + .slider {
+        background-color: #2d5f2d;
+      }
+
+      input:checked + .slider:before {
+        background-color: #ffffff;
+      }
+
+      .switch-label {
+        color: #e0e0e0;
+      }
+
+      .gold-text {
+        color: #FFD700;
+        text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+      }
+
+      .update-content a {
+        color: #64B5F6;
+      }
+
+      .update-content a:hover {
+        color: #90CAF9;
+      }
+
+      .thanks-section {
+        border-top-color: #3a3a3a;
+      }
+
+      .thanks-title {
+        color: #b0b0b0;
+      }
     }
   </style>
 </head>
 <body>
   <h2>Copy Tabs</h2>
+
+  <!-- 업데이트 알림 -->
+  <div id="updateNotification">
+    <div class="update-header">
+      <span class="update-title">What's New in v1.1.0</span>
+      <button class="close-update" id="closeUpdate">&times;</button>
+    </div>
+    <div class="update-content">
+      New features:
+      <ul>
+        <li>Supports dark mode (only follows browser settings)</li>
+        <li><span class="gold-text">Updated the icon to a beautiful gold color!</span></li>
+      </ul>
+      <div class="thanks-section">
+        <div class="thanks-title">Special Thanks</div>
+        <div>
+           Special thanks to
+            <a href="https://github.com/5dongdong2" target="_blank" class="contributor-link">
+            <svg class="github-icon" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>Myungjae Lee</span>
+          </a><br>
+          He provided the great idea for this amazing update!
+        </div>
+        <div style="margin-top: 8px;">
+          If you ever have a beautiful idea, share it as a <a href="https://github.com/memento13/copytabs" target="_blank">GitHub issue</a>
+          or find me somewhere in Seoul! :D
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="switch-container">
     <label class="switch">
       <input type="checkbox" id="sortSwitch">
