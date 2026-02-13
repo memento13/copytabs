@@ -21,6 +21,24 @@ A simple Chrome extension that copies URLs from your browser tabs.
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select this extension directory.
 
+## Build and Packaging
+
+This project uses a `dist`-based packaging flow for Chrome Web Store uploads.
+
+1. Build distributable files:
+```bash
+./scripts/build-dist.sh
+```
+2. Create an upload ZIP from `dist`:
+```bash
+./scripts/package-webstore.sh
+```
+3. Upload the generated ZIP in `release/`.
+
+Notes:
+- The upload ZIP is created from `dist` contents, so `manifest.json` is at the ZIP root.
+- Build scripts and development-only files are not included in the upload package.
+
 ## Usage
 
 ### Chrome Web Store

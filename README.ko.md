@@ -21,6 +21,24 @@
 3. 오른쪽 상단의 **개발자 모드**를 활성화합니다.
 4. **압축해제된 확장 프로그램을 로드합니다**를 클릭하고 확장 프로그램 디렉터리를 선택합니다.
 
+## 빌드 및 패키징
+
+Chrome Web Store 업로드는 `dist` 기반 패키징을 사용합니다.
+
+1. 배포 파일 생성:
+```bash
+./scripts/build-dist.sh
+```
+2. `dist` 기준 업로드 ZIP 생성:
+```bash
+./scripts/package-webstore.sh
+```
+3. 생성된 ZIP(`release/`)을 웹스토어에 업로드합니다.
+
+참고:
+- 업로드 ZIP은 `dist` 내부 파일을 루트로 압축하므로 `manifest.json`이 ZIP 최상위에 위치합니다.
+- 빌드 스크립트 및 개발용 파일은 업로드 패키지에 포함되지 않습니다.
+
 ## 사용 방법
 
 ### Chrome Web Store
