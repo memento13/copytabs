@@ -25,7 +25,22 @@ A simple Chrome extension that copies URLs from your browser tabs.
 
 This project uses a `dist`-based packaging flow for Chrome Web Store uploads.
 
-1. Build distributable files:
+### Localized Update Notification Workflow
+
+- Source files for update notifications:
+  - `patchnotes/update-notification/en.html`
+  - `patchnotes/update-notification/ko.html`
+  - `patchnotes/update-notification/es.html`
+  - `patchnotes/update-notification/de.html`
+  - `patchnotes/update-notification/hy.html`
+- Sync HTML sources into `_locales/*/messages.json`:
+```bash
+python3 ./scripts/sync_update_notification_html.py
+```
+
+### Build Steps
+
+1. Build distributable files (includes HTML sync automatically):
 ```bash
 ./scripts/build-dist.sh
 ```

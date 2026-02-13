@@ -3,6 +3,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DIST_DIR="${ROOT_DIR}/dist"
+SYNC_SCRIPT="${ROOT_DIR}/scripts/sync_update_notification_html.py"
 
 ALLOWLIST_FILES=(
   "manifest.json"
@@ -15,6 +16,11 @@ ALLOWLIST_DIRS=(
   "_locales"
   "icons"
 )
+
+echo "[build] Syncing localized update notification HTML..."
+python3 "${SYNC_SCRIPT}" \
+  --source-dir "${ROOT_DIR}/patchnotes/update-notification" \
+  --locales-dir "${ROOT_DIR}/_locales"
 
 echo "[build] Preparing dist directory..."
 rm -rf "${DIST_DIR}"

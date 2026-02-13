@@ -25,7 +25,22 @@
 
 Chrome Web Store 업로드는 `dist` 기반 패키징을 사용합니다.
 
-1. 배포 파일 생성:
+### 업데이트 알림 다국어 관리 방식
+
+- 업데이트 알림 HTML 원본 파일:
+  - `patchnotes/update-notification/en.html`
+  - `patchnotes/update-notification/ko.html`
+  - `patchnotes/update-notification/es.html`
+  - `patchnotes/update-notification/de.html`
+  - `patchnotes/update-notification/hy.html`
+- HTML 원본을 `_locales/*/messages.json`으로 동기화:
+```bash
+python3 ./scripts/sync_update_notification_html.py
+```
+
+### 빌드 절차
+
+1. 배포 파일 생성 (동기화 자동 실행 포함):
 ```bash
 ./scripts/build-dist.sh
 ```
