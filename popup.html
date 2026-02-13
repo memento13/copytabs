@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <title>Copy Tabs</title>
   <style>
@@ -153,23 +154,28 @@
       cursor: pointer;
       transition: background-color 0.3s;
     }
+
     button:hover {
       background-color: #45a049;
     }
+
     #status {
       margin-top: 10px;
       padding: 8px;
       border-radius: 4px;
       display: none;
     }
+
     .success {
       background-color: #dff0d8;
       color: #3c763d;
     }
+
     .error {
       background-color: #f2dede;
       color: #a94442;
     }
+
     .switch-container {
       display: flex;
       align-items: center;
@@ -179,6 +185,7 @@
       border-radius: 4px;
       transition: background-color 0.3s;
     }
+
     .switch {
       position: relative;
       display: inline-block;
@@ -186,11 +193,13 @@
       height: 20px;
       margin-right: 10px;
     }
+
     .switch input {
       opacity: 0;
       width: 0;
       height: 0;
     }
+
     .slider {
       position: absolute;
       cursor: pointer;
@@ -202,6 +211,7 @@
       transition: .4s;
       border-radius: 20px;
     }
+
     .slider:before {
       position: absolute;
       content: "";
@@ -213,12 +223,15 @@
       transition: .4s;
       border-radius: 50%;
     }
-    input:checked + .slider {
+
+    input:checked+.slider {
       background-color: #4CAF50;
     }
-    input:checked + .slider:before {
+
+    input:checked+.slider:before {
       transform: translateX(20px);
     }
+
     .switch-label {
       font-size: 14px;
       color: #333;
@@ -298,11 +311,11 @@
         background-color: #d0d0d0;
       }
 
-      input:checked + .slider {
+      input:checked+.slider {
         background-color: #2d5f2d;
       }
 
-      input:checked + .slider:before {
+      input:checked+.slider:before {
         background-color: #ffffff;
       }
 
@@ -333,34 +346,39 @@
     }
   </style>
 </head>
+
 <body>
-  <h2>Copy Tabs</h2>
+  <h2 data-i18n="extensionTitle">Copy Tabs</h2>
 
   <!-- 업데이트 알림 -->
   <div id="updateNotification">
     <div class="update-header">
-      <span class="update-title">What's New in v1.1.0</span>
+      <span class="update-title" data-i18n="updateTitle">What's New in v1.1.0</span>
       <button class="close-update" id="closeUpdate">&times;</button>
     </div>
     <div class="update-content">
-      New features:
+      <span data-i18n="newFeatures">New features:</span>
       <ul>
-        <li>Supports dark mode (only follows browser settings)</li>
-        <li><span class="gold-text">Updated the icon to a beautiful gold color!</span></li>
+        <li data-i18n="featureDarkMode">Supports dark mode (only follows browser settings)</li>
+        <li><span class="gold-text" data-i18n="featureGoldIcon">Updated the icon to a beautiful gold color!</span></li>
       </ul>
       <div class="thanks-section">
-        <div class="thanks-title">Special Thanks</div>
+        <div class="thanks-title" data-i18n="specialThanks">Special Thanks</div>
         <div>
-           Special thanks to
-            <a href="https://github.com/5dongdong2" target="_blank" class="contributor-link">
-            <svg class="github-icon" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span data-i18n="thanksPerson">Special thanks to</span>
+          <a href="https://github.com/5dongdong2" target="_blank" class="contributor-link">
+            <svg class="github-icon" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+            </svg>
             <span>Myungjae Lee</span>
           </a><br>
-          He provided the great idea for this amazing update!
+          <span data-i18n="thanksIdea">He provided the great idea for this amazing update!</span>
         </div>
         <div style="margin-top: 8px;">
-          If you ever have a beautiful idea, share it as a <a href="https://github.com/memento13/copytabs" target="_blank">GitHub issue</a>
-          or find me somewhere in Seoul! :D
+          <span data-i18n="thanksContribute">If you ever have a beautiful idea, share it as a</span> <a
+            href="https://github.com/memento13/copytabs" target="_blank" data-i18n="githubIssue">GitHub issue</a>
+          <span data-i18n="thanksSeoul">or find me somewhere in Seoul! :D</span>
         </div>
       </div>
     </div>
@@ -371,12 +389,13 @@
       <input type="checkbox" id="sortSwitch">
       <span class="slider"></span>
     </label>
-    <span class="switch-label">Sort URLs alphabetically</span>
+    <span class="switch-label" data-i18n="sortLabel">Sort URLs alphabetically</span>
   </div>
-  <button id="copyButton">Copy Current Tabs</button>
-  <button id="copySelectedButton">Copy Selected Tabs</button>
-  <button id="copyAllWindowsButton">Copy All Windows Tabs</button>
+  <button id="copyButton" data-i18n="copyCurrentTabs">Copy Current Tabs</button>
+  <button id="copySelectedButton" data-i18n="copySelectedTabs">Copy Selected Tabs</button>
+  <button id="copyAllWindowsButton" data-i18n="copyAllWindowsTabs">Copy All Windows Tabs</button>
   <div id="status"></div>
   <script src="popup.js"></script>
 </body>
-</html> 
+
+</html>

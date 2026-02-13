@@ -1,0 +1,100 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Nombre de la extensión"
+    },
+    "appDescription": {
+        "message": "Una extensión sencilla de Chrome para copiar las URLs de las pestañas de tu navegador.",
+        "description": "Descripción de la extensión"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Título mostrado en el encabezado del popup"
+    },
+    "updateTitle": {
+        "message": "Novedades en v1.1.0",
+        "description": "Título de la notificación de actualización"
+    },
+    "featureDarkMode": {
+        "message": "Modo oscuro (sigue la configuración del navegador)",
+        "description": "Descripción de la función de modo oscuro"
+    },
+    "featureGoldIcon": {
+        "message": "¡El icono se ha actualizado con un hermoso color dorado!",
+        "description": "Descripción de la función del icono dorado"
+    },
+    "newFeatures": {
+        "message": "Nuevas funciones:",
+        "description": "Etiqueta de nuevas funciones"
+    },
+    "specialThanks": {
+        "message": "Agradecimientos Especiales",
+        "description": "Título de la sección de agradecimientos"
+    },
+    "thanksPerson": {
+        "message": "Agradecimiento especial a",
+        "description": "Prefijo del mensaje de agradecimiento"
+    },
+    "thanksIdea": {
+        "message": "¡Proporcionó la gran idea para esta increíble actualización!",
+        "description": "Mensaje de agradecimiento al contribuidor"
+    },
+    "thanksContribute": {
+        "message": "Si tienes una idea genial, compártela como un",
+        "description": "Mensaje de invitación a contribuir"
+    },
+    "githubIssue": {
+        "message": "issue en GitHub",
+        "description": "Texto del enlace de GitHub issue"
+    },
+    "thanksSeoul": {
+        "message": "¡o encuéntrame en algún lugar de Seúl! :D",
+        "description": "Mensaje divertido sobre encontrar al desarrollador"
+    },
+    "sortLabel": {
+        "message": "Ordenar URLs alfabéticamente",
+        "description": "Etiqueta del interruptor de ordenación"
+    },
+    "copyCurrentTabs": {
+        "message": "Copiar Pestañas Actuales",
+        "description": "Botón para copiar pestañas de la ventana actual"
+    },
+    "copySelectedTabs": {
+        "message": "Copiar Pestañas Seleccionadas",
+        "description": "Botón para copiar pestañas seleccionadas"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Copiar Pestañas de Todas las Ventanas",
+        "description": "Botón para copiar pestañas de todas las ventanas"
+    },
+    "successCopied": {
+        "message": "¡Se copiaron $COUNT$ URLs únicas de pestañas al portapapeles!",
+        "description": "Mensaje de éxito al copiar pestañas",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "¡Se copiaron $COUNT$ URLs únicas de todas las ventanas al portapapeles!",
+        "description": "Mensaje de éxito al copiar pestañas de todas las ventanas",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Error: $MESSAGE$",
+        "description": "Prefijo de mensaje de error",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "No se pudo acceder a las pestañas"
+            }
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Extension name"
+    },
+    "appDescription": {
+        "message": "A simple Chrome extension to copy URLs from your browser tabs.",
+        "description": "Extension description"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Title displayed in popup header"
+    },
+    "updateTitle": {
+        "message": "What's New in v1.1.0",
+        "description": "Update notification title"
+    },
+    "featureDarkMode": {
+        "message": "Supports dark mode (only follows browser settings)",
+        "description": "Dark mode feature description"
+    },
+    "featureGoldIcon": {
+        "message": "Updated the icon to a beautiful gold color!",
+        "description": "Gold icon feature description"
+    },
+    "newFeatures": {
+        "message": "New features:",
+        "description": "New features label"
+    },
+    "specialThanks": {
+        "message": "Special Thanks",
+        "description": "Special thanks section title"
+    },
+    "thanksPerson": {
+        "message": "Special thanks to",
+        "description": "Thanks message prefix"
+    },
+    "thanksIdea": {
+        "message": "He provided the great idea for this amazing update!",
+        "description": "Thanks message for the contributor"
+    },
+    "thanksContribute": {
+        "message": "If you ever have a beautiful idea, share it as a",
+        "description": "Contribution invitation message"
+    },
+    "githubIssue": {
+        "message": "GitHub issue",
+        "description": "GitHub issue link text"
+    },
+    "thanksSeoul": {
+        "message": "or find me somewhere in Seoul! :D",
+        "description": "Fun message about finding the developer"
+    },
+    "sortLabel": {
+        "message": "Sort URLs alphabetically",
+        "description": "Label for the sort toggle switch"
+    },
+    "copyCurrentTabs": {
+        "message": "Copy Current Tabs",
+        "description": "Button to copy current window tabs"
+    },
+    "copySelectedTabs": {
+        "message": "Copy Selected Tabs",
+        "description": "Button to copy selected tabs"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Copy All Windows Tabs",
+        "description": "Button to copy all windows tabs"
+    },
+    "successCopied": {
+        "message": "Successfully copied $COUNT$ unique tab URLs to clipboard!",
+        "description": "Success message after copying tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "Successfully copied $COUNT$ unique tab URLs from all windows to clipboard!",
+        "description": "Success message after copying all windows tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Error: $MESSAGE$",
+        "description": "Error message prefix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Could not access tabs"
+            }
+        }
+    }
+}

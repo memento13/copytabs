@@ -1,0 +1,100 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Name der Erweiterung"
+    },
+    "appDescription": {
+        "message": "Eine einfache Chrome-Erweiterung zum Kopieren von URLs aus Ihren Browser-Tabs.",
+        "description": "Beschreibung der Erweiterung"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Titel im Popup-Header"
+    },
+    "updateTitle": {
+        "message": "Neuigkeiten in v1.1.0",
+        "description": "Titel der Update-Benachrichtigung"
+    },
+    "featureDarkMode": {
+        "message": "Dark Mode wird unterstützt (folgt nur den Browsereinstellungen)",
+        "description": "Beschreibung der Dark-Mode-Funktion"
+    },
+    "featureGoldIcon": {
+        "message": "Das Symbol wurde in einer schönen Goldfarbe aktualisiert!",
+        "description": "Beschreibung der Goldsymbol-Funktion"
+    },
+    "newFeatures": {
+        "message": "Neue Funktionen:",
+        "description": "Label für neue Funktionen"
+    },
+    "specialThanks": {
+        "message": "Besonderer Dank",
+        "description": "Titel des Dankesabschnitts"
+    },
+    "thanksPerson": {
+        "message": "Besonderer Dank an",
+        "description": "Präfix der Dankesnachricht"
+    },
+    "thanksIdea": {
+        "message": "Er hat die großartige Idee für dieses tolle Update geliefert!",
+        "description": "Dankesnachricht für den Mitwirkenden"
+    },
+    "thanksContribute": {
+        "message": "Wenn du eine tolle Idee hast, teile sie als",
+        "description": "Einladung zur Mitwirkung"
+    },
+    "githubIssue": {
+        "message": "GitHub-Issue",
+        "description": "Text des GitHub-Issue-Links"
+    },
+    "thanksSeoul": {
+        "message": "oder finde mich irgendwo in Seoul! :D",
+        "description": "Lustige Nachricht über den Entwickler"
+    },
+    "sortLabel": {
+        "message": "URLs alphabetisch sortieren",
+        "description": "Label für den Sortierschalter"
+    },
+    "copyCurrentTabs": {
+        "message": "Aktuelle Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren der Tabs des aktuellen Fensters"
+    },
+    "copySelectedTabs": {
+        "message": "Ausgewählte Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren ausgewählter Tabs"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Alle Fenster-Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren aller Fenster-Tabs"
+    },
+    "successCopied": {
+        "message": "$COUNT$ eindeutige Tab-URLs erfolgreich in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren von Tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "$COUNT$ eindeutige Tab-URLs aus allen Fenstern erfolgreich in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren aller Fenster-Tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Fehler: $MESSAGE$",
+        "description": "Fehlermeldungs-Präfix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Zugriff auf Tabs nicht möglich"
+            }
+        }
+    }
+}

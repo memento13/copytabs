@@ -1,0 +1,100 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Extension name"
+    },
+    "appDescription": {
+        "message": "Chrome-ի պարզ ընդլայնում՝ ձեր ներդիրներից URL-ները պատճենելու համար։",
+        "description": "Extension description"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Popup header title"
+    },
+    "updateTitle": {
+        "message": "Ինչ նորություն կա v1.1.0-ում",
+        "description": "Update notification title"
+    },
+    "featureDarkMode": {
+        "message": "Աջակցում է մուգ ռեժիմը (հետևում է միայն բրաուզերի կարգավորումներին)",
+        "description": "Dark mode feature"
+    },
+    "featureGoldIcon": {
+        "message": "Պատկերակը թարմացվել է գեղեցիկ ոսկեգույն գույնով։",
+        "description": "Gold icon feature"
+    },
+    "newFeatures": {
+        "message": "Նոր հնարավորություններ՝",
+        "description": "New features label"
+    },
+    "specialThanks": {
+        "message": "Հատուկ շնորհակալություն",
+        "description": "Special thanks title"
+    },
+    "thanksPerson": {
+        "message": "Հատուկ շնորհակալություն՝",
+        "description": "Thanks prefix"
+    },
+    "thanksIdea": {
+        "message": "Նա առաջարկեց այս հիանալի թարմացման գաղափարը։",
+        "description": "Thanks to contributor"
+    },
+    "thanksContribute": {
+        "message": "Եթե ունեք գեղեցիկ գաղափար, կիսվեք այն որպես",
+        "description": "Contribute invitation"
+    },
+    "githubIssue": {
+        "message": "GitHub issue",
+        "description": "GitHub issue text"
+    },
+    "thanksSeoul": {
+        "message": "կամ գտեք ինձ Սեուլի ինչ-որ մի վայրում! :D",
+        "description": "Seoul message"
+    },
+    "sortLabel": {
+        "message": "Դասավորել URL-ները այբբենական կարգով",
+        "description": "Sort toggle label"
+    },
+    "copyCurrentTabs": {
+        "message": "Պատճենել ընթացիկ ներդիրները",
+        "description": "Copy current tabs button"
+    },
+    "copySelectedTabs": {
+        "message": "Պատճենել ընտրված ներդիրները",
+        "description": "Copy selected tabs button"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Պատճենել բոլոր պատուհանների ներդիրները",
+        "description": "Copy all windows button"
+    },
+    "successCopied": {
+        "message": "Հաջողությամբ պատճենվեց $COUNT$ եզակի ներդիրի URL-ը սեղմատախտակին։",
+        "description": "Success message",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "Բոլոր պատուհաններից $COUNT$ եզակի ներդիրի URL-ը հաջողությամբ պատճենվեց սեղմատախտակին։",
+        "description": "All windows success",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Սխալ՝ $MESSAGE$",
+        "description": "Error prefix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Հնարավոր չէ մուտք գործել ներդիրներ"
+            }
+        }
+    }
+}
