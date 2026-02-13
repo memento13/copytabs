@@ -11,45 +11,9 @@
         "message": "Copy Tabs",
         "description": "Título mostrado en el encabezado del popup"
     },
-    "updateTitle": {
-        "message": "Novedades en v1.1.0",
-        "description": "Título de la notificación de actualización"
-    },
-    "featureDarkMode": {
-        "message": "Modo oscuro (sigue la configuración del navegador)",
-        "description": "Descripción de la función de modo oscuro"
-    },
-    "featureGoldIcon": {
-        "message": "¡El icono se ha actualizado con un hermoso color dorado!",
-        "description": "Descripción de la función del icono dorado"
-    },
-    "newFeatures": {
-        "message": "Nuevas funciones:",
-        "description": "Etiqueta de nuevas funciones"
-    },
-    "specialThanks": {
-        "message": "Agradecimientos Especiales",
-        "description": "Título de la sección de agradecimientos"
-    },
-    "thanksPerson": {
-        "message": "Agradecimiento especial a",
-        "description": "Prefijo del mensaje de agradecimiento"
-    },
-    "thanksIdea": {
-        "message": "¡Proporcionó la gran idea para esta increíble actualización!",
-        "description": "Mensaje de agradecimiento al contribuidor"
-    },
-    "thanksContribute": {
-        "message": "Si tienes una idea genial, compártela como un",
-        "description": "Mensaje de invitación a contribuir"
-    },
-    "githubIssue": {
-        "message": "issue en GitHub",
-        "description": "Texto del enlace de GitHub issue"
-    },
-    "thanksSeoul": {
-        "message": "¡o encuéntrame en algún lugar de Seúl! :D",
-        "description": "Mensaje divertido sobre encontrar al desarrollador"
+    "updateNotificationHtml": {
+        "message": "<div class='update-header'><span class='update-title'>Novedades en v1.1.0</span><button class='close-update' id='closeUpdate' aria-label='Cerrar'>&times;</button></div><div class='update-content'><span>Nuevas funciones:</span><ul><li>Modo oscuro (sigue la configuración del navegador)</li><li><span class='gold-text'>¡El icono se ha actualizado con un hermoso color dorado!</span></li></ul><div class='thanks-section'><div class='thanks-title'>Agradecimientos Especiales</div><div><span>Agradecimiento especial a </span><a href='https://github.com/5dongdong2' target='_blank' rel='noopener noreferrer' class='contributor-link'>Myungjae Lee</a><br><span>¡Proporcionó la gran idea para esta increíble actualización!</span></div><div class='thanks-footer'><span>Si tienes una idea genial, compártela como un </span><a href='https://github.com/memento13/copytabs' target='_blank' rel='noopener noreferrer'>issue en GitHub</a><span> ¡o encuéntrame en algún lugar de Seúl! :D</span></div></div></div>",
+        "description": "HTML localizado de la notificación de actualización"
     },
     "sortLabel": {
         "message": "Ordenar URLs alfabéticamente",

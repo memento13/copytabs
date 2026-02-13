@@ -1,0 +1,45 @@
+# Copy Tabs
+
+[English Documentation](README.md)
+
+브라우저 탭의 URL을 간편하게 복사할 수 있는 Chrome 확장 프로그램입니다.
+
+## 기능
+
+- 현재 창의 모든 탭 복사
+- 현재 창에서 선택한 탭만 복사
+- 모든 Chrome 창의 탭 복사
+- URL 알파벳순 정렬 옵션
+- 중복 URL 자동 제거
+- 브라우저 설정 기반 다크 모드 지원
+
+## 설치 방법
+
+### 개발자 모드로 설치
+1. 이 저장소를 클론하거나 소스 코드를 다운로드합니다.
+2. Chrome에서 `chrome://extensions/`를 엽니다.
+3. 오른쪽 상단의 **개발자 모드**를 활성화합니다.
+4. **압축해제된 확장 프로그램을 로드합니다**를 클릭하고 확장 프로그램 디렉터리를 선택합니다.
+
+## 사용 방법
+
+### Chrome Web Store
+[Chrome Web Store에서 설치](https://chromewebstore.google.com/detail/hgjinpdejcihlmiibklehdammbfchaek?utm_source=item-share-cb)
+
+### 직접 사용
+1. Chrome 툴바에서 확장 프로그램 아이콘을 클릭합니다.
+2. 아래 옵션 중 하나를 선택합니다.
+   - `Copy Current Tabs`: 현재 창의 모든 탭을 복사합니다.
+   - `Copy Selected Tabs`: 현재 창에서 선택한 탭만 복사합니다.
+   - `Copy All Windows Tabs`: 모든 Chrome 창의 탭을 복사합니다.
+3. 필요하면 `Sort URLs alphabetically`를 켭니다.
+4. URL이 클립보드에 복사됩니다.
+
+## 라이선스
+
+이 프로젝트는 MIT 라이선스를 따릅니다.
+자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
+
+## 기여
+
+기여를 환영합니다. 이슈 등록 또는 Pull Request를 자유롭게 남겨주세요.

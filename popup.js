@@ -1,8 +1,14 @@
 document.addEventListener('DOMContentLoaded', async function () {
-  // i18n: data-i18n 속성이 있는 모든 요소에 번역 적용
+  // i18n: 일반 텍스트 번역 적용
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const msg = chrome.i18n.getMessage(el.getAttribute('data-i18n'));
     if (msg) el.textContent = msg;
+  });
+
+  // i18n: HTML 블록 번역 적용 (업데이트 알림처럼 언어별 마크업이 다른 경우)
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const msg = chrome.i18n.getMessage(el.getAttribute('data-i18n-html'));
+    if (msg) el.innerHTML = msg;
   });
 
   const copyButton = document.getElementById('copyButton');
@@ -28,9 +34,11 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   // 업데이트 알림 닫기 버튼
-  closeUpdate.addEventListener('click', function () {
-    updateNotification.classList.remove('show');
-  });
+  if (closeUpdate && updateNotification) {
+    closeUpdate.addEventListener('click', function () {
+      updateNotification.classList.remove('show');
+    });
+  }
 
   // 저장된 정렬 설정을 로드
   const { shouldSort = true } = await chrome.storage.local.get('shouldSort');

@@ -11,45 +11,9 @@
         "message": "Copy Tabs",
         "description": "Popup header title"
     },
-    "updateTitle": {
-        "message": "Ինչ նորություն կա v1.1.0-ում",
-        "description": "Update notification title"
-    },
-    "featureDarkMode": {
-        "message": "Աջակցում է մուգ ռեժիմը (հետևում է միայն բրաուզերի կարգավորումներին)",
-        "description": "Dark mode feature"
-    },
-    "featureGoldIcon": {
-        "message": "Պատկերակը թարմացվել է գեղեցիկ ոսկեգույն գույնով։",
-        "description": "Gold icon feature"
-    },
-    "newFeatures": {
-        "message": "Նոր հնարավորություններ՝",
-        "description": "New features label"
-    },
-    "specialThanks": {
-        "message": "Հատուկ շնորհակալություն",
-        "description": "Special thanks title"
-    },
-    "thanksPerson": {
-        "message": "Հատուկ շնորհակալություն՝",
-        "description": "Thanks prefix"
-    },
-    "thanksIdea": {
-        "message": "Նա առաջարկեց այս հիանալի թարմացման գաղափարը։",
-        "description": "Thanks to contributor"
-    },
-    "thanksContribute": {
-        "message": "Եթե ունեք գեղեցիկ գաղափար, կիսվեք այն որպես",
-        "description": "Contribute invitation"
-    },
-    "githubIssue": {
-        "message": "GitHub issue",
-        "description": "GitHub issue text"
-    },
-    "thanksSeoul": {
-        "message": "կամ գտեք ինձ Սեուլի ինչ-որ մի վայրում! :D",
-        "description": "Seoul message"
+    "updateNotificationHtml": {
+        "message": "<div class='update-header'><span class='update-title'>Ինչ նորություն կա v1.1.0-ում</span><button class='close-update' id='closeUpdate' aria-label='Փակել'>&times;</button></div><div class='update-content'><span>Նոր հնարավորություններ՝</span><ul><li>Աջակցում է մուգ ռեժիմը (հետևում է միայն բրաուզերի կարգավորումներին)</li><li><span class='gold-text'>Պատկերակը թարմացվել է գեղեցիկ ոսկեգույն գույնով։</span></li></ul><div class='thanks-section'><div class='thanks-title'>Հատուկ շնորհակալություն</div><div><span>Հատուկ շնորհակալություն՝ </span><a href='https://github.com/5dongdong2' target='_blank' rel='noopener noreferrer' class='contributor-link'>Myungjae Lee</a><br><span>Նա առաջարկեց այս հիանալի թարմացման գաղափարը։</span></div><div class='thanks-footer'><span>Եթե ունեք գեղեցիկ գաղափար, կիսվեք այն որպես </span><a href='https://github.com/memento13/copytabs' target='_blank' rel='noopener noreferrer'>GitHub issue</a><span> կամ գտեք ինձ Սեուլի ինչ-որ մի վայրում! :D</span></div></div></div>",
+        "description": "Թարմացման ծանուցման տեղայնացված HTML բովանդակություն"
     },
     "sortLabel": {
         "message": "Դասավորել URL-ները այբբենական կարգով",

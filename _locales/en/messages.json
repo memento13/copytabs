@@ -11,45 +11,9 @@
         "message": "Copy Tabs",
         "description": "Title displayed in popup header"
     },
-    "updateTitle": {
-        "message": "What's New in v1.1.0",
-        "description": "Update notification title"
-    },
-    "featureDarkMode": {
-        "message": "Supports dark mode (only follows browser settings)",
-        "description": "Dark mode feature description"
-    },
-    "featureGoldIcon": {
-        "message": "Updated the icon to a beautiful gold color!",
-        "description": "Gold icon feature description"
-    },
-    "newFeatures": {
-        "message": "New features:",
-        "description": "New features label"
-    },
-    "specialThanks": {
-        "message": "Special Thanks",
-        "description": "Special thanks section title"
-    },
-    "thanksPerson": {
-        "message": "Special thanks to",
-        "description": "Thanks message prefix"
-    },
-    "thanksIdea": {
-        "message": "He provided the great idea for this amazing update!",
-        "description": "Thanks message for the contributor"
-    },
-    "thanksContribute": {
-        "message": "If you ever have a beautiful idea, share it as a",
-        "description": "Contribution invitation message"
-    },
-    "githubIssue": {
-        "message": "GitHub issue",
-        "description": "GitHub issue link text"
-    },
-    "thanksSeoul": {
-        "message": "or find me somewhere in Seoul! :D",
-        "description": "Fun message about finding the developer"
+    "updateNotificationHtml": {
+        "message": "<div class='update-header'><span class='update-title'>What's New in v1.1.0</span><button class='close-update' id='closeUpdate' aria-label='Close'>&times;</button></div><div class='update-content'><span>New features:</span><ul><li>Supports dark mode (only follows browser settings)</li><li><span class='gold-text'>Updated the icon to a beautiful gold color!</span></li></ul><div class='thanks-section'><div class='thanks-title'>Special Thanks</div><div><span>Special thanks to </span><a href='https://github.com/5dongdong2' target='_blank' rel='noopener noreferrer' class='contributor-link'>Myungjae Lee</a><br><span>He provided the great idea for this amazing update!</span></div><div class='thanks-footer'><span>If you ever have a beautiful idea, share it as a </span><a href='https://github.com/memento13/copytabs' target='_blank' rel='noopener noreferrer'>GitHub issue</a><span> or find me somewhere in Seoul! :D</span></div></div></div>",
+        "description": "Localized update notification HTML"
     },
     "sortLabel": {
         "message": "Sort URLs alphabetically",
