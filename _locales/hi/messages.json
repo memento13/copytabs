@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "एक्सटेंशन का नाम"
+    },
+    "appDescription": {
+        "message": "अपने ब्राउज़र टैब से URL कॉपी करने के लिए एक सरल Chrome एक्सटेंशन।",
+        "description": "एक्सटेंशन का विवरण"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "पॉपअप हेडर में प्रदर्शित शीर्षक"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">v1.1.0 में नया क्या है</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"बंद करें\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>नई सुविधाएँ:</span>\n  <ul>\n    <li>बहुभाषी समर्थन</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">विशेष धन्यवाद</div>\n    <div>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a>\n      <span> को विशेष धन्यवाद</span><br>\n      <span>उन्होंने इस शानदार अपडेट के लिए बेहतरीन विचार दिया!</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>यदि आपके पास कोई अच्छा विचार है, तो उसे </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub issue</a>\n      <span> के रूप में साझा करें या मुझे सियोल में कहीं खोजें! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "अपडेट अधिसूचना के लिए स्थानीयकृत HTML"
+    },
+    "sortLabel": {
+        "message": "URL को वर्णानुक्रम में क्रमबद्ध करें",
+        "description": "सॉर्ट टॉगल स्विच के लिए लेबल"
+    },
+    "copyCurrentTabs": {
+        "message": "वर्तमान टैब कॉपी करें",
+        "description": "वर्तमान विंडो के टैब कॉपी करने का बटन"
+    },
+    "copySelectedTabs": {
+        "message": "चयनित टैब कॉपी करें",
+        "description": "चयनित टैब कॉपी करने का बटन"
+    },
+    "copyAllWindowsTabs": {
+        "message": "सभी विंडो के टैब कॉपी करें",
+        "description": "सभी विंडो के टैब कॉपी करने का बटन"
+    },
+    "successCopied": {
+        "message": "$COUNT$ अद्वितीय टैब URL क्लिपबोर्ड पर सफलतापूर्वक कॉपी हो गए!",
+        "description": "टैब कॉपी करने के बाद सफलता संदेश",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "सभी विंडो से $COUNT$ अद्वितीय टैब URL क्लिपबोर्ड पर सफलतापूर्वक कॉपी हो गए!",
+        "description": "सभी विंडो के टैब कॉपी करने के बाद सफलता संदेश",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "त्रुटि: $MESSAGE$",
+        "description": "त्रुटि संदेश उपसर्ग",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "टैब तक पहुँचने में असमर्थ"
+            }
+        }
+    }
+}

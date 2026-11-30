@@ -12,6 +12,7 @@ A simple Chrome extension that copies URLs from your browser tabs.
 - Optional alphabetical URL sorting
 - Automatic duplicate URL removal
 - Dark mode support based on browser settings
+- Multi-language support
 
 ## Installation
 
@@ -33,6 +34,10 @@ This project uses a `dist`-based packaging flow for Chrome Web Store uploads.
   - `patchnotes/update-notification/es.html`
   - `patchnotes/update-notification/de.html`
   - `patchnotes/update-notification/hy.html`
+  - `patchnotes/update-notification/ro.html`
+  - `patchnotes/update-notification/hi.html`
+  - `patchnotes/update-notification/ja.html`
+  - `patchnotes/update-notification/fi.html`
 - Sync HTML sources into `_locales/*/messages.json`:
 ```bash
 python3 ./scripts/sync_update_notification_html.py

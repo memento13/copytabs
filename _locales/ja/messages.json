@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "拡張機能名"
+    },
+    "appDescription": {
+        "message": "ブラウザのタブからURLを簡単にコピーできるシンプルなChrome拡張機能です。",
+        "description": "拡張機能の説明"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "ポップアップヘッダーに表示されるタイトル"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">v1.1.0 の新機能</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"閉じる\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>新しい機能:</span>\n  <ul>\n    <li>多言語サポート</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">スペシャルサンクス</div>\n    <div>\n      <span>特別な感謝: </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>この素晴らしいアップデートの素敵なアイデアを提供してくれました！</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>素敵なアイデアがあれば、</span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Issue</a>\n      <span> で共有するか、ソウルのどこかで見つけてください！ :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "ローカライズされたアップデート通知HTML"
+    },
+    "sortLabel": {
+        "message": "URLをアルファベット順に並べ替え",
+        "description": "並べ替えトグルスイッチのラベル"
+    },
+    "copyCurrentTabs": {
+        "message": "現在のタブをコピー",
+        "description": "現在のウィンドウのタブをコピーするボタン"
+    },
+    "copySelectedTabs": {
+        "message": "選択したタブをコピー",
+        "description": "選択したタブをコピーするボタン"
+    },
+    "copyAllWindowsTabs": {
+        "message": "すべてのウィンドウのタブをコピー",
+        "description": "すべてのウィンドウのタブをコピーするボタン"
+    },
+    "successCopied": {
+        "message": "$COUNT$件のユニークなタブURLをクリップボードにコピーしました！",
+        "description": "タブのコピー成功メッセージ",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "すべてのウィンドウから$COUNT$件のユニークなタブURLをクリップボードにコピーしました！",
+        "description": "すべてのウィンドウのタブコピー成功メッセージ",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "エラー: $MESSAGE$",
+        "description": "エラーメッセージの接頭辞",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "タブにアクセスできませんでした"
+            }
+        }
+    }
+}

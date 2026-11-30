@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Laajennuksen nimi"
+    },
+    "appDescription": {
+        "message": "Yksinkertainen Chrome-laajennus selaimen välilehtien URL-osoitteiden kopioimiseen.",
+        "description": "Laajennuksen kuvaus"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Ponnahdusikkunan otsikossa näytettävä nimi"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">Uutta versiossa v1.1.0</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"Sulje\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>Uudet ominaisuudet:</span>\n  <ul>\n    <li>Monikielinen tuki</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">Erityiskiitokset</div>\n    <div>\n      <span>Erityiskiitokset: </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>Hän antoi loistavan idean tähän upeaan päivitykseen!</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>Jos sinulla on hieno idea, jaa se </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub-issuena</a>\n      <span> tai etsi minut jostain Soulista! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "Lokalisoitu päivitysilmoituksen HTML"
+    },
+    "sortLabel": {
+        "message": "Järjestä URL-osoitteet aakkosjärjestykseen",
+        "description": "Lajittelukytkimen teksti"
+    },
+    "copyCurrentTabs": {
+        "message": "Kopioi nykyiset välilehdet",
+        "description": "Painike nykyisen ikkunan välilehtien kopioimiseen"
+    },
+    "copySelectedTabs": {
+        "message": "Kopioi valitut välilehdet",
+        "description": "Painike valittujen välilehtien kopioimiseen"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Kopioi kaikkien ikkunoiden välilehdet",
+        "description": "Painike kaikkien ikkunoiden välilehtien kopioimiseen"
+    },
+    "successCopied": {
+        "message": "$COUNT$ yksilöllistä välilehden URL-osoitetta kopioitu leikepöydälle!",
+        "description": "Onnistumisviesti välilehtien kopioinnin jälkeen",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "$COUNT$ yksilöllistä välilehden URL-osoitetta kaikista ikkunoista kopioitu leikepöydälle!",
+        "description": "Onnistumisviesti kaikkien ikkunoiden välilehtien kopioinnin jälkeen",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Virhe: $MESSAGE$",
+        "description": "Virheviestin etuliite",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Välilehtiä ei voitu käyttää"
+            }
+        }
+    }
+}

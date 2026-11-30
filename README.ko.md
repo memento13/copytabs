@@ -12,6 +12,7 @@
 - URL 알파벳순 정렬 옵션
 - 중복 URL 자동 제거
 - 브라우저 설정 기반 다크 모드 지원
+- 다국어 지원
 
 ## 설치 방법
 
@@ -33,6 +34,10 @@ Chrome Web Store 업로드는 `dist` 기반 패키징을 사용합니다.
   - `patchnotes/update-notification/es.html`
   - `patchnotes/update-notification/de.html`
   - `patchnotes/update-notification/hy.html`
+  - `patchnotes/update-notification/ro.html`
+  - `patchnotes/update-notification/hi.html`
+  - `patchnotes/update-notification/ja.html`
+  - `patchnotes/update-notification/fi.html`
 - HTML 원본을 `_locales/*/messages.json`으로 동기화:
 ```bash
 python3 ./scripts/sync_update_notification_html.py
