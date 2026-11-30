@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Numele extensiei"
+    },
+    "appDescription": {
+        "message": "O extensie simplă Chrome pentru a copia URL-urile din filele browserului tău.",
+        "description": "Descrierea extensiei"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Titlul afișat în antetul popup-ului"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">Noutăți în v1.2.0</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"Închide\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>Funcții noi:</span>\n  <ul>\n    <li>Suport multilingv</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">Mulțumiri speciale</div>\n    <div>\n      <span>Mulțumiri speciale lui </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>El a oferit ideea grozavă pentru această actualizare minunată!</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>Dacă ai vreodată o idee grozavă, împărtășește-o ca un </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub issue</a>\n      <span> sau găsește-mă undeva în Seul! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "Conținut HTML localizat pentru notificarea de actualizare"
+    },
+    "sortLabel": {
+        "message": "Sortează URL-urile alfabetic",
+        "description": "Eticheta comutatorului de sortare"
+    },
+    "copyCurrentTabs": {
+        "message": "Copiază filele curente",
+        "description": "Buton pentru copierea filelor din fereastra curentă"
+    },
+    "copySelectedTabs": {
+        "message": "Copiază filele selectate",
+        "description": "Buton pentru copierea filelor selectate"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Copiază filele din toate ferestrele",
+        "description": "Buton pentru copierea filelor din toate ferestrele"
+    },
+    "successCopied": {
+        "message": "S-au copiat cu succes $COUNT$ URL-uri unice de file în clipboard!",
+        "description": "Mesaj de succes după copierea filelor",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "S-au copiat cu succes $COUNT$ URL-uri unice din toate ferestrele în clipboard!",
+        "description": "Mesaj de succes după copierea filelor din toate ferestrele",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Eroare: $MESSAGE$",
+        "description": "Prefix pentru mesajul de eroare",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Nu s-au putut accesa filele"
+            }
+        }
+    }
+}

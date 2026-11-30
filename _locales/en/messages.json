@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Extension name"
+    },
+    "appDescription": {
+        "message": "A simple Chrome extension to copy URLs from your browser tabs.",
+        "description": "Extension description"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Title displayed in popup header"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">What's New in v1.2.0</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"Close\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>New features:</span>\n  <ul>\n    <li>Multi-language support</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">Special Thanks</div>\n    <div>\n      <span>Special thanks to </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>He provided the great idea for this amazing update!</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>If you ever have a beautiful idea, share it as a </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub issue</a>\n      <span> or find me somewhere in Seoul! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "Localized update notification HTML"
+    },
+    "sortLabel": {
+        "message": "Sort URLs alphabetically",
+        "description": "Label for the sort toggle switch"
+    },
+    "copyCurrentTabs": {
+        "message": "Copy Current Tabs",
+        "description": "Button to copy current window tabs"
+    },
+    "copySelectedTabs": {
+        "message": "Copy Selected Tabs",
+        "description": "Button to copy selected tabs"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Copy All Windows Tabs",
+        "description": "Button to copy all windows tabs"
+    },
+    "successCopied": {
+        "message": "Successfully copied $COUNT$ unique tab URLs to clipboard!",
+        "description": "Success message after copying tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "Successfully copied $COUNT$ unique tab URLs from all windows to clipboard!",
+        "description": "Success message after copying all windows tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Error: $MESSAGE$",
+        "description": "Error message prefix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Could not access tabs"
+            }
+        }
+    }
+}

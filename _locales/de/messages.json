@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Name der Erweiterung"
+    },
+    "appDescription": {
+        "message": "Eine einfache Chrome-Erweiterung zum Kopieren von URLs aus Ihren Browser-Tabs.",
+        "description": "Beschreibung der Erweiterung"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Titel im Popup-Header"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">Neuigkeiten in v1.2.0</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"Schließen\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>Neue Funktionen:</span>\n  <ul>\n    <li>Mehrsprachige Unterstützung</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">Besonderer Dank</div>\n    <div>\n      <span>Besonderer Dank an </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>Er hat die großartige Idee für dieses tolle Update geliefert!</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>Wenn du eine tolle Idee hast, teile sie als </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub-Issue</a>\n      <span> oder finde mich irgendwo in Seoul! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "Lokalisierter HTML-Inhalt für die Update-Benachrichtigung"
+    },
+    "sortLabel": {
+        "message": "URLs alphabetisch sortieren",
+        "description": "Label für den Sortierschalter"
+    },
+    "copyCurrentTabs": {
+        "message": "Aktuelle Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren der Tabs des aktuellen Fensters"
+    },
+    "copySelectedTabs": {
+        "message": "Ausgewählte Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren ausgewählter Tabs"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Alle Fenster-Tabs kopieren",
+        "description": "Schaltfläche zum Kopieren aller Fenster-Tabs"
+    },
+    "successCopied": {
+        "message": "$COUNT$ eindeutige Tab-URLs erfolgreich in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren von Tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "$COUNT$ eindeutige Tab-URLs aus allen Fenstern erfolgreich in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren aller Fenster-Tabs",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Fehler: $MESSAGE$",
+        "description": "Fehlermeldungs-Präfix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Zugriff auf Tabs nicht möglich"
+            }
+        }
+    }
+}

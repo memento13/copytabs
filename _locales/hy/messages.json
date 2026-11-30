@@ -1,0 +1,64 @@
+{
+    "appName": {
+        "message": "Copy Tabs",
+        "description": "Extension name"
+    },
+    "appDescription": {
+        "message": "Chrome-ի պարզ ընդլայնում՝ ձեր ներդիրներից URL-ները պատճենելու համար։",
+        "description": "Extension description"
+    },
+    "extensionTitle": {
+        "message": "Copy Tabs",
+        "description": "Popup header title"
+    },
+    "updateNotificationHtml": {
+        "message": "<div class=\"update-header\">\n  <span class=\"update-title\">Ինչ նորություն կա v1.2.0-ում</span>\n  <button class=\"close-update\" id=\"closeUpdate\" aria-label=\"Փակել\">&times;</button>\n</div>\n<div class=\"update-content\">\n  <span>Նոր հնարավորություններ՝</span>\n  <ul>\n    <li>Բազմալեզու աջակցություն</li>\n    <li>🇰🇷 🇩🇪 🇷🇴 🇺🇸 🇪🇸 🇦🇲 🇬🇧 🇮🇳 🇯🇵 🇫🇮 🇦🇺</li>\n  </ul>\n  <div class=\"thanks-section\">\n    <div class=\"thanks-title\">Հատուկ շնորհակալություն</div>\n    <div>\n      <span>Հատուկ շնորհակալություն՝ </span>\n      <a href=\"https://github.com/5dongdong2\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"contributor-link\">Myungjae Lee</a><br>\n      <span>Նա առաջարկեց այս հիանալի թարմացման գաղափարը։</span>\n    </div>\n    <div class=\"thanks-footer\">\n      <span>Եթե ունեք գեղեցիկ գաղափար, կիսվեք այն որպես </span>\n      <a href=\"https://github.com/memento13/copytabs\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub issue</a>\n      <span> կամ գտեք ինձ Սեուլի ինչ-որ մի վայրում! :D</span>\n    </div>\n  </div>\n</div>",
+        "description": "Թարմացման ծանուցման տեղայնացված HTML բովանդակություն"
+    },
+    "sortLabel": {
+        "message": "Դասավորել URL-ները այբբենական կարգով",
+        "description": "Sort toggle label"
+    },
+    "copyCurrentTabs": {
+        "message": "Պատճենել ընթացիկ ներդիրները",
+        "description": "Copy current tabs button"
+    },
+    "copySelectedTabs": {
+        "message": "Պատճենել ընտրված ներդիրները",
+        "description": "Copy selected tabs button"
+    },
+    "copyAllWindowsTabs": {
+        "message": "Պատճենել բոլոր պատուհանների ներդիրները",
+        "description": "Copy all windows button"
+    },
+    "successCopied": {
+        "message": "Հաջողությամբ պատճենվեց $COUNT$ եզակի ներդիրի URL-ը սեղմատախտակին։",
+        "description": "Success message",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedAllWindows": {
+        "message": "Բոլոր պատուհաններից $COUNT$ եզակի ներդիրի URL-ը հաջողությամբ պատճենվեց սեղմատախտակին։",
+        "description": "All windows success",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "errorPrefix": {
+        "message": "Սխալ՝ $MESSAGE$",
+        "description": "Error prefix",
+        "placeholders": {
+            "message": {
+                "content": "$1",
+                "example": "Հնարավոր չէ մուտք գործել ներդիրներ"
+            }
+        }
+    }
+}
