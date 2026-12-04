@@ -199,9 +199,9 @@ test('copyTextToClipboard uses navigator.clipboard first and falls back to execC
   );
 });
 
-test('manifest.json preserves version 1.2.0 and minimal permissions', () => {
+test('manifest.json preserves version 1.2.1 and minimal permissions', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8'));
-  assert.equal(manifest.version, '1.2.0');
+  assert.equal(manifest.version, '1.2.1');
   assert.equal(manifest.manifest_version, 3);
   assert.equal(manifest.default_locale, 'en');
   assert.deepEqual(manifest.permissions, ['tabs', 'clipboardWrite', 'storage']);
@@ -235,7 +235,7 @@ test('all 9 locales share identical keys, required placeholders, and synced upda
     assert.deepEqual(Object.keys(messages), enKeys, `Key mismatch for locale ${loc}`);
     assert.equal(messages.updateNotificationHtml.message, html, `Out-of-sync HTML for locale ${loc}`);
     assert.match(html, /id="closeUpdate"/);
-    assert.match(html, /v1\.2\.0/);
+    assert.match(html, /v1\.2\.1/);
 
     for (const key of countPlaceholderKeys) {
       assert.match(messages[key].message, /\$COUNT\$/, `Missing $COUNT$ in ${loc}.${key}`);
@@ -413,7 +413,7 @@ function createFakePopupHarness({
 
   const chromeObj = {
     runtime: {
-      getManifest: () => ({ version: '1.2.0' }),
+      getManifest: () => ({ version: '1.2.1' }),
     },
     i18n: {
       getUILanguage: () => uiLanguage,
@@ -503,7 +503,7 @@ test('popup initialization applies i18n, tab counts, saved settings, and notific
     uiLanguage: 'ko',
     messages: {
       extensionTitle: 'Copy Tabs KO',
-      updateNotificationHtml: '<div>v1.2.0</div>',
+      updateNotificationHtml: '<div>v1.2.1</div>',
       successCopiedMarkdownAllWindows: 'Copied $1 markdown tabs',
     },
     storageData: { shouldSort: false, copyFormat: 'markdown' },
@@ -532,7 +532,7 @@ test('popup initialization applies i18n, tab counts, saved settings, and notific
   assert.equal(harness.elements.sortSwitch.checked, false);
   assert.equal(harness.elements.markdownFormatBtn.getAttribute('aria-pressed'), 'true');
   assert.equal(harness.elements.updateNotification.classList.contains('show'), true);
-  assert.equal(harness.storedState.lastSeenVersion, '1.2.0');
+  assert.equal(harness.storedState.lastSeenVersion, '1.2.1');
 
   // Keyboard close via Escape inside banner restores focus to sortSwitch
   harness.elements.closeUpdate.focus();
@@ -557,7 +557,7 @@ test('popup initialization applies i18n, tab counts, saved settings, and notific
 
 test('popup startup does not clobber user toggles made before storage.local.get resolves', async () => {
   const harness = createFakePopupHarness({
-    storageData: { lastSeenVersion: '1.2.0', shouldSort: true, copyFormat: 'url' },
+    storageData: { lastSeenVersion: '1.2.1', shouldSort: true, copyFormat: 'url' },
     tabsByQuery: {
       current: [
         { windowId: 1, index: 0, url: 'https://z.test', title: 'Z', highlighted: true },
@@ -587,7 +587,7 @@ test('popup startup does not clobber user toggles made before storage.local.get 
 test('popup waits for saved settings before immediate copy and ignores IME composition keys', async () => {
   const harness = createFakePopupHarness({
     messages: { emptyTabs: 'Empty!' },
-    storageData: { lastSeenVersion: '1.2.0', shouldSort: false, copyFormat: 'markdown' },
+    storageData: { lastSeenVersion: '1.2.1', shouldSort: false, copyFormat: 'markdown' },
     tabsByQuery: {
       current: [
         { windowId: 1, index: 0, url: 'https://z.test', title: 'Z', highlighted: false },
@@ -630,7 +630,7 @@ test('popup handles nullish storage.local.get result without throwing', async ()
   assert.equal(harness.elements.sortSwitch.checked, true);
   assert.equal(harness.elements.urlFormatBtn.getAttribute('aria-pressed'), 'true');
   assert.equal(harness.elements.updateNotification.classList.contains('show'), true);
-  assert.equal(harness.storedState.lastSeenVersion, '1.2.0');
+  assert.equal(harness.storedState.lastSeenVersion, '1.2.1');
 });
 
 test('popup.html includes dark-mode color-scheme, reduced-motion, forced-colors, and shortcut aria attributes', () => {
@@ -689,7 +689,7 @@ test('helper functions guard against non-finite indices, invalid entries, and Ma
 test('popup formats string rejections via errorPrefix', async () => {
   const harness = createFakePopupHarness({
     messages: { errorPrefix: 'Error: $1' },
-    storageData: { lastSeenVersion: '1.2.0' },
+    storageData: { lastSeenVersion: '1.2.1' },
     tabsQueryError: 'tab query denied',
   });
 
