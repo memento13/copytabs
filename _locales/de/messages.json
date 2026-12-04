@@ -60,5 +60,45 @@
                 "example": "Zugriff auf Tabs nicht möglich"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Kopierformat",
+        "description": "Beschriftung für die Kopierformatauswahl"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL-Kopierformatoption"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown-Kopierformatoption"
+    },
+    "emptyTabs": {
+        "message": "Keine kopierbaren Tab-URLs gefunden.",
+        "description": "Meldung, wenn keine kopierbaren Tabs gefunden wurden"
+    },
+    "successCopiedMarkdown": {
+        "message": "$COUNT$ eindeutige Tabs erfolgreich als Markdown in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren von Tabs als Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "$COUNT$ eindeutige Tabs aus allen Fenstern erfolgreich als Markdown in die Zwischenablage kopiert!",
+        "description": "Erfolgsmeldung nach dem Kopieren aller Fenster-Tabs als Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Tasten: 1 Aktuell · 2 Auswahl · 3 Alle",
+        "description": "Hinweis zu Tastenkürzeln im Popup"
     }
 }

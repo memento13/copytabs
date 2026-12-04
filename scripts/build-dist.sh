@@ -39,7 +39,8 @@ done
 find "${DIST_DIR}" -name ".DS_Store" -type f -delete
 
 if command -v jq >/dev/null 2>&1; then
-  echo "[build] Validating locale JSON files..."
+  echo "[build] Validating manifest and locale JSON files..."
+  jq . "${DIST_DIR}/manifest.json" >/dev/null
   while IFS= read -r -d '' locale_file; do
     jq . "${locale_file}" >/dev/null
   done < <(find "${DIST_DIR}/_locales" -name "messages.json" -type f -print0)

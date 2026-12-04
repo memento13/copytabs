@@ -60,5 +60,45 @@
                 "example": "Could not access tabs"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Copy format",
+        "description": "Label for copy format selector"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL copy format option"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown copy format option"
+    },
+    "emptyTabs": {
+        "message": "No copyable tab URLs found.",
+        "description": "Message shown when no copyable tabs are found"
+    },
+    "successCopiedMarkdown": {
+        "message": "Successfully copied $COUNT$ unique tabs as Markdown to clipboard!",
+        "description": "Success message after copying tabs as Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "Successfully copied $COUNT$ unique tabs from all windows as Markdown to clipboard!",
+        "description": "Success message after copying all windows tabs as Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Shortcuts: 1 Current · 2 Selected · 3 All",
+        "description": "Keyboard shortcut hint in popup footer"
     }
 }

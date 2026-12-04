@@ -60,5 +60,45 @@
                 "example": "タブにアクセスできませんでした"
             }
         }
+    },
+    "formatLabel": {
+        "message": "コピー形式",
+        "description": "コピー形式セレクターのラベル"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URLコピー形式オプション"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdownコピー形式オプション"
+    },
+    "emptyTabs": {
+        "message": "コピー可能なタブURLが見つかりませんでした。",
+        "description": "コピー可能なタブがない場合のメッセージ"
+    },
+    "successCopiedMarkdown": {
+        "message": "$COUNT$件のユニークなタブをMarkdown形式でクリップボードにコピーしました！",
+        "description": "Markdown形式でタブをコピーした時の成功メッセージ",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "すべてのウィンドウから$COUNT$件のユニークなタブをMarkdown形式でクリップボードにコピーしました！",
+        "description": "すべてのウィンドウのタブをMarkdown形式でコピーした時の成功メッセージ",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "ショートカット: 1 現在 · 2 選択 · 3 全ウィンドウ",
+        "description": "ポップアップ下部のショートカット案内"
     }
 }

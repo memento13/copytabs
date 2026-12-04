@@ -60,5 +60,45 @@
                 "example": "탭에 접근할 수 없습니다"
             }
         }
+    },
+    "formatLabel": {
+        "message": "복사 형식",
+        "description": "복사 형식 선택 라벨"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL 복사 형식 옵션"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown 복사 형식 옵션"
+    },
+    "emptyTabs": {
+        "message": "복사할 수 있는 탭 URL이 없습니다.",
+        "description": "복사할 수 있는 탭이 없을 때 표시하는 메시지"
+    },
+    "successCopiedMarkdown": {
+        "message": "$COUNT$개의 고유 탭을 Markdown 형식으로 클립보드에 복사했습니다!",
+        "description": "Markdown 형식으로 탭 복사 성공 메시지",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "모든 창에서 $COUNT$개의 고유 탭을 Markdown 형식으로 클립보드에 복사했습니다!",
+        "description": "모든 창 탭을 Markdown 형식으로 복사 성공 메시지",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "단축키: 1 현재 · 2 선택 · 3 모든 창",
+        "description": "팝업 하단 키보드 단축키 안내"
     }
 }

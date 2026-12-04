@@ -84,8 +84,15 @@ def main() -> int:
         print(f"[sync] No locale directories with messages.json found in: {locales_dir}", file=sys.stderr)
         return 1
 
+    known_locales = {locale_dir.name for locale_dir in locale_dirs}
     changed_files: list[Path] = []
     errors: list[str] = []
+
+    for html_path in sorted(source_dir.glob("*.html")):
+        if html_path.stem not in known_locales:
+            errors.append(
+                f"[sync] Orphan HTML source without matching locale directory: {html_path}"
+            )
 
     for locale_dir in locale_dirs:
         locale = locale_dir.name

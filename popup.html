@@ -1,21 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+  <meta charset="UTF-8">
   <title>Copy Tabs</title>
   <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
     /* 라이트 모드 (기본) */
     body {
-      width: 300px;
-      padding: 10px;
-      font-family: Arial, sans-serif;
+      width: 320px;
+      margin: 0;
+      padding: 10px 12px;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: #ffffff;
-      color: #000000;
+      color: #111111;
       transition: background-color 0.3s, color 0.3s;
     }
 
     h2 {
-      color: #000000;
+      margin: 0 0 8px 0;
+      font-size: 17px;
+      line-height: 1.25;
+      color: #111111;
       transition: color 0.3s;
     }
 
@@ -25,8 +41,8 @@
       background-color: #e8f5e9;
       border: 1px solid #4CAF50;
       border-radius: 6px;
-      padding: 12px;
-      margin-bottom: 15px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
       transition: background-color 0.3s, border-color 0.3s;
     }
 
@@ -38,7 +54,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      gap: 8px;
+      margin-bottom: 6px;
     }
 
     .update-title {
@@ -51,62 +68,70 @@
     .close-update {
       background: none;
       border: none;
-      color: #666;
+      color: #555;
       cursor: pointer;
       font-size: 18px;
       padding: 0;
       width: auto;
+      min-width: 24px;
+      min-height: 24px;
       margin: 0;
       line-height: 1;
-      transition: color 0.3s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      flex-shrink: 0;
+      transition: color 0.2s, background-color 0.2s;
     }
 
     .close-update:hover {
-      color: #333;
-      background: none;
+      color: #222;
+      background-color: rgba(0, 0, 0, 0.06);
     }
 
     .update-content {
       font-size: 12px;
       color: #333;
-      line-height: 1.5;
+      line-height: 1.4;
       transition: color 0.3s;
     }
 
     .update-content ul {
-      margin: 8px 0 0 0;
-      padding-left: 20px;
+      margin: 5px 0 0 0;
+      padding-left: 18px;
     }
 
     .update-content li {
-      margin: 4px 0;
+      margin: 3px 0;
+      overflow-wrap: anywhere;
     }
 
     .update-content a {
-      color: #2196F3;
+      color: #1565C0;
       text-decoration: none;
       font-weight: 500;
       transition: color 0.3s;
     }
 
     .update-content a:hover {
-      color: #1976D2;
+      color: #0D47A1;
       text-decoration: underline;
     }
 
     .thanks-section {
-      margin-top: 12px;
-      padding-top: 12px;
-      border-top: 1px solid #e0e0e0;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid #d5e5d6;
       font-size: 12px;
-      line-height: 1.6;
+      line-height: 1.45;
       transition: border-color 0.3s;
     }
 
     .thanks-title {
       font-weight: 600;
-      margin-bottom: 6px;
-      color: #555;
+      margin-bottom: 4px;
+      color: #444;
       transition: color 0.3s;
     }
 
@@ -117,63 +142,21 @@
     }
 
     .thanks-footer {
-      margin-top: 8px;
+      margin-top: 6px;
     }
 
-    .gold-text {
-      color: #D4A017;
-      font-weight: bold;
-      text-shadow:
-        0 0 8px rgba(255, 215, 0, 0.8),
-        1px 1px 2px rgba(212, 160, 23, 0.4);
-      background: linear-gradient(135deg, #FFD700 0%, #D4A017 50%, #B8860B 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      display: inline-block;
-    }
-
-    button {
-      width: 100%;
-      padding: 8px;
-      margin: 5px 0;
-      background-color: #4CAF50;
-      color: white;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      transition: background-color 0.3s;
-    }
-
-    button:hover {
-      background-color: #45a049;
-    }
-
-    #status {
-      margin-top: 10px;
-      padding: 8px;
-      border-radius: 4px;
-      display: none;
-    }
-
-    .success {
-      background-color: #dff0d8;
-      color: #3c763d;
-    }
-
-    .error {
-      background-color: #f2dede;
-      color: #a94442;
-    }
-
+    /* 정렬 스위치 */
     .switch-container {
       display: flex;
       align-items: center;
-      margin: 10px 0;
-      padding: 5px;
+      gap: 10px;
+      margin: 0 0 6px 0;
+      padding: 7px 10px;
       background-color: #f8f9fa;
-      border-radius: 4px;
-      transition: background-color 0.3s;
+      border: 1px solid #e9ecef;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s, border-color 0.3s;
     }
 
     .switch {
@@ -181,13 +164,17 @@
       display: inline-block;
       width: 40px;
       height: 20px;
-      margin-right: 10px;
+      flex-shrink: 0;
     }
 
     .switch input {
+      position: absolute;
+      inset: 0;
       opacity: 0;
-      width: 0;
-      height: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      cursor: pointer;
     }
 
     .slider {
@@ -198,7 +185,7 @@
       right: 0;
       bottom: 0;
       background-color: #ccc;
-      transition: .4s;
+      transition: .3s;
       border-radius: 20px;
     }
 
@@ -210,21 +197,197 @@
       left: 2px;
       bottom: 2px;
       background-color: white;
-      transition: .4s;
+      transition: .3s;
       border-radius: 50%;
     }
 
-    input:checked+.slider {
+    input:checked + .slider {
       background-color: #4CAF50;
     }
 
-    input:checked+.slider:before {
+    input:checked + .slider:before {
       transform: translateX(20px);
     }
 
+    .switch input:focus-visible + .slider {
+      outline: 2px solid #1b5e20;
+      outline-offset: 2px;
+    }
+
     .switch-label {
-      font-size: 14px;
-      color: #333;
+      flex: 1;
+      min-width: 0;
+      font-size: 13px;
+      line-height: 1.35;
+      color: #222;
+      overflow-wrap: break-word;
+      transition: color 0.3s;
+    }
+
+    /* 복사 형식 선택 */
+    .format-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 0 0 8px 0;
+      padding: 5px 10px;
+      background-color: #f8f9fa;
+      border: 1px solid #e9ecef;
+      border-radius: 6px;
+      transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    .format-label {
+      flex: 1;
+      min-width: 0;
+      font-size: 13px;
+      line-height: 1.3;
+      color: #222;
+      overflow-wrap: break-word;
+      transition: color 0.3s;
+    }
+
+    .format-toggle {
+      display: inline-flex;
+      flex-shrink: 0;
+      background-color: #e9ecef;
+      border-radius: 5px;
+      padding: 2px;
+      gap: 2px;
+      transition: background-color 0.3s;
+    }
+
+    .format-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: #495057;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 7px;
+      border-radius: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+    }
+
+    .format-btn:hover {
+      color: #111111;
+    }
+
+    .format-btn.active {
+      background-color: #ffffff;
+      color: #2e7d32;
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+    }
+
+    /* 액션 버튼 */
+    .action-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      margin: 5px 0;
+      background-color: #2e7d32;
+      color: #ffffff;
+      border: 1px solid transparent;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, transform 0.08s;
+    }
+
+    .action-btn:hover {
+      background-color: #256628;
+    }
+
+    .action-btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-label {
+      flex: 1;
+      min-width: 0;
+      line-height: 1.3;
+      overflow-wrap: break-word;
+    }
+
+    .tab-count {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background-color: rgba(0, 0, 0, 0.22);
+      color: #ffffff;
+    }
+
+    .tab-count:empty {
+      display: none;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid #1b5e20;
+      outline-offset: 2px;
+    }
+
+    /* 상태 메시지 */
+    #status {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 5px;
+      font-size: 12px;
+      line-height: 1.4;
+      overflow-wrap: break-word;
+      display: none;
+    }
+
+    #status.status-flash {
+      animation: statusFadeIn 0.2s ease-out;
+    }
+
+    @keyframes statusFadeIn {
+      from {
+        opacity: 0.4;
+        transform: translateY(-2px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .success {
+      background-color: #dff0d8;
+      color: #2c5e2d;
+      border: 1px solid #c3e6cb;
+    }
+
+    .error {
+      background-color: #f2dede;
+      color: #8f2d2b;
+      border: 1px solid #f5c6cb;
+    }
+
+    .shortcut-hint {
+      margin-top: 8px;
+      font-size: 11px;
+      line-height: 1.35;
+      color: #5f6368;
+      text-align: center;
+      overflow-wrap: break-word;
       transition: color 0.3s;
     }
 
@@ -249,73 +412,17 @@
       }
 
       .close-update {
-        color: #999;
+        border: none;
+        color: #b0b0b0;
       }
 
       .close-update:hover {
-        color: #e0e0e0;
-        background: none;
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.1);
       }
 
       .update-content {
         color: #c8c8c8;
-      }
-
-      button {
-        background-color: #2d5f2d;
-        color: #ffffff;
-        border: 1px solid #3d6f3d;
-      }
-
-      button:hover {
-        background-color: #3a7a3a;
-        border-color: #4d8f4d;
-      }
-
-      #status {
-        border: 1px solid #3a3a3a;
-      }
-
-      .success {
-        background-color: #1a3a1a;
-        color: #7fd87f;
-        border-color: #2d5f2d;
-      }
-
-      .error {
-        background-color: #3a1a1a;
-        color: #ff8080;
-        border-color: #5f2d2d;
-      }
-
-      .switch-container {
-        background-color: #2a2a2a;
-        border: 1px solid #3a3a3a;
-      }
-
-      .slider {
-        background-color: #4a4a4a;
-      }
-
-      .slider:before {
-        background-color: #d0d0d0;
-      }
-
-      input:checked+.slider {
-        background-color: #2d5f2d;
-      }
-
-      input:checked+.slider:before {
-        background-color: #ffffff;
-      }
-
-      .switch-label {
-        color: #e0e0e0;
-      }
-
-      .gold-text {
-        color: #FFD700;
-        text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
       }
 
       .update-content a {
@@ -327,11 +434,155 @@
       }
 
       .thanks-section {
-        border-top-color: #3a3a3a;
+        border-top-color: #2d5f2d;
       }
 
       .thanks-title {
         color: #b0b0b0;
+      }
+
+      .switch-container,
+      .format-container {
+        background-color: #2a2a2a;
+        border-color: #3a3a3a;
+      }
+
+      .slider {
+        background-color: #4a4a4a;
+      }
+
+      .slider:before {
+        background-color: #d0d0d0;
+      }
+
+      input:checked + .slider {
+        background-color: #388e3c;
+      }
+
+      input:checked + .slider:before {
+        background-color: #ffffff;
+      }
+
+      .switch input:focus-visible + .slider {
+        outline-color: #81c784;
+      }
+
+      .switch-label,
+      .format-label {
+        color: #e0e0e0;
+      }
+
+      .format-toggle {
+        background-color: #1f1f1f;
+      }
+
+      .format-btn {
+        color: #b0b0b0;
+      }
+
+      .format-btn:hover {
+        color: #ffffff;
+      }
+
+      .format-btn.active {
+        background-color: #383838;
+        color: #81c784;
+        box-shadow: none;
+      }
+
+      .action-btn {
+        background-color: #2d5f2d;
+        color: #ffffff;
+        border: 1px solid #3d6f3d;
+      }
+
+      .action-btn:hover {
+        background-color: #3a7a3a;
+        border-color: #4d8f4d;
+      }
+
+      .tab-count {
+        background-color: rgba(0, 0, 0, 0.26);
+      }
+
+      button:focus-visible,
+      a:focus-visible {
+        outline-color: #81c784;
+      }
+
+      .success {
+        background-color: #1a3a1a;
+        color: #8ce08c;
+        border-color: #2d5f2d;
+      }
+
+      .error {
+        background-color: #3a1a1a;
+        color: #ff9494;
+        border-color: #5f2d2d;
+      }
+
+      .shortcut-hint {
+        color: #9e9e9e;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .action-btn:active {
+        transform: none;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .action-btn {
+        border-color: ButtonText;
+      }
+
+      .tab-count {
+        border: 1px solid currentColor;
+      }
+
+      .slider {
+        border: 1px solid ButtonText;
+      }
+
+      .slider:before {
+        background-color: ButtonText;
+        border: 1px solid ButtonText;
+      }
+
+      input:checked + .slider {
+        background-color: Highlight;
+        border-color: Highlight;
+      }
+
+      input:checked + .slider:before {
+        background-color: HighlightText;
+        border-color: HighlightText;
+      }
+
+      .format-btn {
+        border-color: ButtonText;
+      }
+
+      .format-btn.active {
+        background-color: Highlight;
+        color: HighlightText;
+        border-color: Highlight;
+      }
+
+      .switch input:focus-visible + .slider,
+      button:focus-visible,
+      a:focus-visible {
+        outline-color: Highlight;
       }
     }
   </style>
@@ -344,7 +595,7 @@
   <div id="updateNotification" data-i18n-html="updateNotificationHtml">
     <div class="update-header">
       <span class="update-title">What's New in v1.2.0</span>
-      <button class="close-update" id="closeUpdate" aria-label="Close">&times;</button>
+      <button type="button" class="close-update" id="closeUpdate" aria-label="Close">&times;</button>
     </div>
     <div class="update-content">
       <span>New features:</span>
@@ -368,17 +619,37 @@
     </div>
   </div>
 
-  <div class="switch-container">
-    <label class="switch">
+  <label class="switch-container" for="sortSwitch">
+    <span class="switch">
       <input type="checkbox" id="sortSwitch">
       <span class="slider"></span>
-    </label>
+    </span>
     <span class="switch-label" data-i18n="sortLabel">Sort URLs alphabetically</span>
+  </label>
+
+  <div class="format-container" role="group" aria-labelledby="formatLabel">
+    <span class="format-label" id="formatLabel" data-i18n="formatLabel">Copy format</span>
+    <div class="format-toggle">
+      <button type="button" class="format-btn active" data-format="url" data-i18n="formatUrl" aria-pressed="true">URL</button>
+      <button type="button" class="format-btn" data-format="markdown" data-i18n="formatMarkdown" aria-pressed="false">Markdown</button>
+    </div>
   </div>
-  <button id="copyButton" data-i18n="copyCurrentTabs">Copy Current Tabs</button>
-  <button id="copySelectedButton" data-i18n="copySelectedTabs">Copy Selected Tabs</button>
-  <button id="copyAllWindowsButton" data-i18n="copyAllWindowsTabs">Copy All Windows Tabs</button>
-  <div id="status"></div>
+
+  <button type="button" id="copyButton" class="action-btn" aria-keyshortcuts="1">
+    <span class="btn-label" data-i18n="copyCurrentTabs">Copy Current Tabs</span>
+    <span class="tab-count" id="currentCount" aria-hidden="true"></span>
+  </button>
+  <button type="button" id="copySelectedButton" class="action-btn" aria-keyshortcuts="2">
+    <span class="btn-label" data-i18n="copySelectedTabs">Copy Selected Tabs</span>
+    <span class="tab-count" id="selectedCount" aria-hidden="true"></span>
+  </button>
+  <button type="button" id="copyAllWindowsButton" class="action-btn" aria-keyshortcuts="3">
+    <span class="btn-label" data-i18n="copyAllWindowsTabs">Copy All Windows Tabs</span>
+    <span class="tab-count" id="allWindowsCount" aria-hidden="true"></span>
+  </button>
+
+  <div id="status" role="status" aria-live="polite"></div>
+  <div class="shortcut-hint" data-i18n="shortcutHint">Shortcuts: 1 Current · 2 Selected · 3 All</div>
   <script src="popup.js"></script>
 </body>
 

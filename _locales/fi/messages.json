@@ -60,5 +60,45 @@
                 "example": "Välilehtiä ei voitu käyttää"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Kopiointimuoto",
+        "description": "Kopiointimuodon valinnan teksti"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL-kopiointimuoto"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown-kopiointimuoto"
+    },
+    "emptyTabs": {
+        "message": "Kopioitavia välilehtien URL-osoitteita ei löytynyt.",
+        "description": "Viesti kun kopioitavia välilehtiä ei ole"
+    },
+    "successCopiedMarkdown": {
+        "message": "$COUNT$ yksilöllistä välilehteä kopioitu leikepöydälle Markdown-muodossa!",
+        "description": "Onnistumisviesti välilehtien kopioinnin jälkeen Markdown-muodossa",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "$COUNT$ yksilöllistä välilehteä kaikista ikkunoista kopioitu leikepöydälle Markdown-muodossa!",
+        "description": "Onnistumisviesti kaikkien ikkunoiden välilehtien kopioinnin jälkeen Markdown-muodossa",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Pikanäppäimet: 1 Nykyiset · 2 Valitut · 3 Kaikki",
+        "description": "Pikanäppäinvihje ponnahdusikkunan alaosassa"
     }
 }

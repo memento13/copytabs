@@ -60,5 +60,45 @@
                 "example": "No se pudo acceder a las pestañas"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Formato de copia",
+        "description": "Etiqueta del selector de formato de copia"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "Opción de formato URL"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Opción de formato Markdown"
+    },
+    "emptyTabs": {
+        "message": "No se encontraron URLs de pestañas copiables.",
+        "description": "Mensaje cuando no hay pestañas copiables"
+    },
+    "successCopiedMarkdown": {
+        "message": "¡Se copiaron $COUNT$ pestañas únicas en formato Markdown al portapapeles!",
+        "description": "Mensaje de éxito al copiar pestañas en Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "¡Se copiaron $COUNT$ pestañas únicas de todas las ventanas en formato Markdown al portapapeles!",
+        "description": "Mensaje de éxito al copiar todas las pestañas en Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Atajos: 1 Actual · 2 Selección · 3 Todas",
+        "description": "Sugerencia de atajos de teclado en el popup"
     }
 }

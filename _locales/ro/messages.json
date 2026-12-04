@@ -60,5 +60,45 @@
                 "example": "Nu s-au putut accesa filele"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Format de copiere",
+        "description": "Eticheta selectorului de format"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "Opțiunea de format URL"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Opțiunea de format Markdown"
+    },
+    "emptyTabs": {
+        "message": "Nu s-au găsit URL-uri de file care să poată fi copiate.",
+        "description": "Mesaj când nu există file copiabile"
+    },
+    "successCopiedMarkdown": {
+        "message": "S-au copiat cu succes $COUNT$ file unice ca Markdown în clipboard!",
+        "description": "Mesaj de succes la copierea filelor ca Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "S-au copiat cu succes $COUNT$ file unice din toate ferestrele ca Markdown în clipboard!",
+        "description": "Mesaj de succes la copierea tuturor ferestrelor ca Markdown",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Scurtături: 1 Curente · 2 Selectate · 3 Toate",
+        "description": "Indiciu pentru comenzi rapide în subsol"
     }
 }

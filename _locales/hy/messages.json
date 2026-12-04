@@ -60,5 +60,45 @@
                 "example": "Հնարավոր չէ մուտք գործել ներդիրներ"
             }
         }
+    },
+    "formatLabel": {
+        "message": "Պատճենման ձևաչափ",
+        "description": "Format selector label"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL format option"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown format option"
+    },
+    "emptyTabs": {
+        "message": "Պատճենման ենթակա ներդիրի URL չի գտնվել։",
+        "description": "Empty tabs message"
+    },
+    "successCopiedMarkdown": {
+        "message": "Հաջողությամբ պատճենվեց $COUNT$ եզակի ներդիր՝ Markdown ձևաչափով։",
+        "description": "Success message for Markdown copy",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "Բոլոր պատուհաններից $COUNT$ եզակի ներդիր հաջողությամբ պատճենվեց՝ Markdown ձևաչափով։",
+        "description": "Success message for all windows Markdown copy",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "Դյուրանցումներ՝ 1 Ընթացիկ · 2 Ընտրված · 3 Բոլորը",
+        "description": "Shortcut hint in popup footer"
     }
 }

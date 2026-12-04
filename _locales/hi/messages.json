@@ -60,5 +60,45 @@
                 "example": "टैब तक पहुँचने में असमर्थ"
             }
         }
+    },
+    "formatLabel": {
+        "message": "कॉपी प्रारूप",
+        "description": "कॉपी प्रारूप चयनकर्ता के लिए लेबल"
+    },
+    "formatUrl": {
+        "message": "URL",
+        "description": "URL कॉपी प्रारूप विकल्प"
+    },
+    "formatMarkdown": {
+        "message": "Markdown",
+        "description": "Markdown कॉपी प्रारूप विकल्प"
+    },
+    "emptyTabs": {
+        "message": "कॉपी करने के लिए कोई टैब URL नहीं मिला।",
+        "description": "कॉपी करने योग्य टैब न मिलने पर संदेश"
+    },
+    "successCopiedMarkdown": {
+        "message": "$COUNT$ अद्वितीय टैब Markdown के रूप में क्लिपबोर्ड पर सफलतापूर्वक कॉपी हो गए!",
+        "description": "Markdown के रूप में टैब कॉपी करने पर सफलता संदेश",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "5"
+            }
+        }
+    },
+    "successCopiedMarkdownAllWindows": {
+        "message": "सभी विंडो से $COUNT$ अद्वितीय टैब Markdown के रूप में क्लिपबोर्ड पर सफलतापूर्वक कॉपी हो गए!",
+        "description": "सभी विंडो के टैब Markdown के रूप में कॉपी करने पर सफलता संदेश",
+        "placeholders": {
+            "count": {
+                "content": "$1",
+                "example": "12"
+            }
+        }
+    },
+    "shortcutHint": {
+        "message": "शॉर्टकट: 1 वर्तमान · 2 चयनित · 3 सभी",
+        "description": "पॉपअप फ़ुटर में कीबोर्ड शॉर्टकट संकेत"
     }
 }
